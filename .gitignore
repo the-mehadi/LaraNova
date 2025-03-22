@@ -2,8 +2,6 @@
 node_modules/
 
 # Ignore environment files
-.env
-.env.local
 .env.*.local
 
 # Ignore Laravel specific files
@@ -17,7 +15,6 @@ node_modules/
 
 # Ignore IDE specific files
 .idea/
-.vscode/
 *.sublime-project
 *.sublime-workspace
 
@@ -35,3 +32,4 @@ composer.lock
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+config.bat
